@@ -1,0 +1,477 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B3E08422F6E73410056E772 /* libmysqlcppconnx.2.9.6.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B3E08362F6E730D0056E772 /* libmysqlcppconnx.2.9.6.0.dylib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1BB9DC8D2F43FB5E009AB8F7 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1B3E080F2F6E730D0056E772 /* mysql-connector-c++.rb */ = {isa = PBXFileReference; lastKnownFileType = text.script.ruby; path = "mysql-connector-c++.rb"; sourceTree = "<group>"; };
+		1B3E08112F6E730D0056E772 /* api.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api.h; sourceTree = "<group>"; };
+		1B3E08122F6E730D0056E772 /* error.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = error.h; sourceTree = "<group>"; };
+		1B3E08132F6E730D0056E772 /* op_if.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = op_if.h; sourceTree = "<group>"; };
+		1B3E08142F6E730D0056E772 /* settings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = settings.h; sourceTree = "<group>"; };
+		1B3E08152F6E730D0056E772 /* util.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = util.h; sourceTree = "<group>"; };
+		1B3E08162F6E730D0056E772 /* value.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = value.h; sourceTree = "<group>"; };
+		1B3E08182F6E730D0056E772 /* crud.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = crud.h; sourceTree = "<group>"; };
+		1B3E08192F6E730D0056E772 /* error.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = error.h; sourceTree = "<group>"; };
+		1B3E081A2F6E730D0056E772 /* result.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = result.h; sourceTree = "<group>"; };
+		1B3E081B2F6E730D0056E772 /* row.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = row.h; sourceTree = "<group>"; };
+		1B3E081C2F6E730D0056E772 /* session.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = session.h; sourceTree = "<group>"; };
+		1B3E081D2F6E730D0056E772 /* settings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = settings.h; sourceTree = "<group>"; };
+		1B3E081F2F6E730D0056E772 /* collations.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = collations.h; sourceTree = "<group>"; };
+		1B3E08202F6E730D0056E772 /* collection_crud.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = collection_crud.h; sourceTree = "<group>"; };
+		1B3E08212F6E730D0056E772 /* common.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		1B3E08222F6E730D0056E772 /* crud.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = crud.h; sourceTree = "<group>"; };
+		1B3E08232F6E730D0056E772 /* document.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = document.h; sourceTree = "<group>"; };
+		1B3E08242F6E730D0056E772 /* error.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = error.h; sourceTree = "<group>"; };
+		1B3E08252F6E730D0056E772 /* executable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = executable.h; sourceTree = "<group>"; };
+		1B3E08262F6E730D0056E772 /* mysql_charsets.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mysql_charsets.h; sourceTree = "<group>"; };
+		1B3E08272F6E730D0056E772 /* mysql_collations.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mysql_collations.h; sourceTree = "<group>"; };
+		1B3E08282F6E730D0056E772 /* result.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = result.h; sourceTree = "<group>"; };
+		1B3E08292F6E730D0056E772 /* row.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = row.h; sourceTree = "<group>"; };
+		1B3E082A2F6E730D0056E772 /* settings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = settings.h; sourceTree = "<group>"; };
+		1B3E082B2F6E730D0056E772 /* table_crud.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = table_crud.h; sourceTree = "<group>"; };
+		1B3E082D2F6E730D0056E772 /* common.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		1B3E082E2F6E730D0056E772 /* common_constants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = common_constants.h; sourceTree = "<group>"; };
+		1B3E082F2F6E730D0056E772 /* version_info.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = version_info.h; sourceTree = "<group>"; };
+		1B3E08302F6E730D0056E772 /* xapi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = xapi.h; sourceTree = "<group>"; };
+		1B3E08312F6E730D0056E772 /* xdevapi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = xdevapi.h; sourceTree = "<group>"; };
+		1B3E08342F6E730D0056E772 /* libmysqlcppconnx.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libmysqlcppconnx.dylib; sourceTree = "<group>"; };
+		1B3E08352F6E730D0056E772 /* libmysqlcppconnx.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libmysqlcppconnx.2.dylib; sourceTree = "<group>"; };
+		1B3E08362F6E730D0056E772 /* libmysqlcppconnx.2.9.6.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libmysqlcppconnx.2.9.6.0.dylib; sourceTree = "<group>"; };
+		1B3E08382F6E730D0056E772 /* INFO_BIN */ = {isa = PBXFileReference; lastKnownFileType = text; path = INFO_BIN; sourceTree = "<group>"; };
+		1B3E08392F6E730D0056E772 /* INFO_SRC */ = {isa = PBXFileReference; lastKnownFileType = text; path = INFO_SRC; sourceTree = "<group>"; };
+		1B3E083A2F6E730D0056E772 /* INSTALL_RECEIPT.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = INSTALL_RECEIPT.json; sourceTree = "<group>"; };
+		1B3E083B2F6E730D0056E772 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		1B3E083C2F6E730D0056E772 /* mysql-concpp-config.cmake */ = {isa = PBXFileReference; lastKnownFileType = text; path = "mysql-concpp-config.cmake"; sourceTree = "<group>"; };
+		1B3E083D2F6E730D0056E772 /* mysql-concpp-config-version.cmake */ = {isa = PBXFileReference; lastKnownFileType = text; path = "mysql-concpp-config-version.cmake"; sourceTree = "<group>"; };
+		1B3E083E2F6E730D0056E772 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		1B3E083F2F6E730D0056E772 /* README.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+		1B3E08402F6E730D0056E772 /* sbom.spdx.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sbom.spdx.json; sourceTree = "<group>"; };
+		1BB9DC8F2F43FB5E009AB8F7 /* Data-Project */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Data-Project"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1BB9DCA02F43FBA5009AB8F7 /* Exceptions for "Data-Project" folder in "Data-Project" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Dog.cpp,
+			);
+			target = 1BB9DC8E2F43FB5E009AB8F7 /* Data-Project */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1BB9DC912F43FB5E009AB8F7 /* Data-Project */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1BB9DCA02F43FBA5009AB8F7 /* Exceptions for "Data-Project" folder in "Data-Project" target */,
+			);
+			path = "Data-Project";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1BB9DC8C2F43FB5E009AB8F7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B3E08422F6E73410056E772 /* libmysqlcppconnx.2.9.6.0.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B3E080E2F6E730D0056E772 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08412F6E730D0056E772 /* 9.6.0 */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1B3E08102F6E730D0056E772 /* .brew */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E080F2F6E730D0056E772 /* mysql-connector-c++.rb */,
+			);
+			path = .brew;
+			sourceTree = "<group>";
+		};
+		1B3E08172F6E730D0056E772 /* common */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08112F6E730D0056E772 /* api.h */,
+				1B3E08122F6E730D0056E772 /* error.h */,
+				1B3E08132F6E730D0056E772 /* op_if.h */,
+				1B3E08142F6E730D0056E772 /* settings.h */,
+				1B3E08152F6E730D0056E772 /* util.h */,
+				1B3E08162F6E730D0056E772 /* value.h */,
+			);
+			path = common;
+			sourceTree = "<group>";
+		};
+		1B3E081E2F6E730D0056E772 /* detail */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08182F6E730D0056E772 /* crud.h */,
+				1B3E08192F6E730D0056E772 /* error.h */,
+				1B3E081A2F6E730D0056E772 /* result.h */,
+				1B3E081B2F6E730D0056E772 /* row.h */,
+				1B3E081C2F6E730D0056E772 /* session.h */,
+				1B3E081D2F6E730D0056E772 /* settings.h */,
+			);
+			path = detail;
+			sourceTree = "<group>";
+		};
+		1B3E082C2F6E730D0056E772 /* devapi */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E081E2F6E730D0056E772 /* detail */,
+				1B3E081F2F6E730D0056E772 /* collations.h */,
+				1B3E08202F6E730D0056E772 /* collection_crud.h */,
+				1B3E08212F6E730D0056E772 /* common.h */,
+				1B3E08222F6E730D0056E772 /* crud.h */,
+				1B3E08232F6E730D0056E772 /* document.h */,
+				1B3E08242F6E730D0056E772 /* error.h */,
+				1B3E08252F6E730D0056E772 /* executable.h */,
+				1B3E08262F6E730D0056E772 /* mysql_charsets.h */,
+				1B3E08272F6E730D0056E772 /* mysql_collations.h */,
+				1B3E08282F6E730D0056E772 /* result.h */,
+				1B3E08292F6E730D0056E772 /* row.h */,
+				1B3E082A2F6E730D0056E772 /* settings.h */,
+				1B3E082B2F6E730D0056E772 /* table_crud.h */,
+			);
+			path = devapi;
+			sourceTree = "<group>";
+		};
+		1B3E08322F6E730D0056E772 /* mysqlx */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08172F6E730D0056E772 /* common */,
+				1B3E082C2F6E730D0056E772 /* devapi */,
+				1B3E082D2F6E730D0056E772 /* common.h */,
+				1B3E082E2F6E730D0056E772 /* common_constants.h */,
+				1B3E082F2F6E730D0056E772 /* version_info.h */,
+				1B3E08302F6E730D0056E772 /* xapi.h */,
+				1B3E08312F6E730D0056E772 /* xdevapi.h */,
+			);
+			path = mysqlx;
+			sourceTree = "<group>";
+		};
+		1B3E08332F6E730D0056E772 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08322F6E730D0056E772 /* mysqlx */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		1B3E08372F6E730D0056E772 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08342F6E730D0056E772 /* libmysqlcppconnx.dylib */,
+				1B3E08352F6E730D0056E772 /* libmysqlcppconnx.2.dylib */,
+				1B3E08362F6E730D0056E772 /* libmysqlcppconnx.2.9.6.0.dylib */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		1B3E08412F6E730D0056E772 /* 9.6.0 */ = {
+			isa = PBXGroup;
+			children = (
+				1B3E08102F6E730D0056E772 /* .brew */,
+				1B3E08332F6E730D0056E772 /* include */,
+				1B3E08372F6E730D0056E772 /* lib */,
+				1B3E08382F6E730D0056E772 /* INFO_BIN */,
+				1B3E08392F6E730D0056E772 /* INFO_SRC */,
+				1B3E083A2F6E730D0056E772 /* INSTALL_RECEIPT.json */,
+				1B3E083B2F6E730D0056E772 /* LICENSE.txt */,
+				1B3E083C2F6E730D0056E772 /* mysql-concpp-config.cmake */,
+				1B3E083D2F6E730D0056E772 /* mysql-concpp-config-version.cmake */,
+				1B3E083E2F6E730D0056E772 /* README.md */,
+				1B3E083F2F6E730D0056E772 /* README.txt */,
+				1B3E08402F6E730D0056E772 /* sbom.spdx.json */,
+			);
+			name = 9.6.0;
+			path = "../../../../../../usr/local/Cellar/mysql-connector-c++/9.6.0";
+			sourceTree = "<group>";
+		};
+		1BB9DC862F43FB5E009AB8F7 = {
+			isa = PBXGroup;
+			children = (
+				1BB9DC912F43FB5E009AB8F7 /* Data-Project */,
+				1B3E080E2F6E730D0056E772 /* Frameworks */,
+				1BB9DC902F43FB5E009AB8F7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1BB9DC902F43FB5E009AB8F7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1BB9DC8F2F43FB5E009AB8F7 /* Data-Project */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1BB9DC8E2F43FB5E009AB8F7 /* Data-Project */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BB9DC962F43FB5E009AB8F7 /* Build configuration list for PBXNativeTarget "Data-Project" */;
+			buildPhases = (
+				1BB9DC8B2F43FB5E009AB8F7 /* Sources */,
+				1BB9DC8C2F43FB5E009AB8F7 /* Frameworks */,
+				1BB9DC8D2F43FB5E009AB8F7 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1BB9DC912F43FB5E009AB8F7 /* Data-Project */,
+			);
+			name = "Data-Project";
+			packageProductDependencies = (
+			);
+			productName = "Data-Project";
+			productReference = 1BB9DC8F2F43FB5E009AB8F7 /* Data-Project */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BB9DC872F43FB5E009AB8F7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					1BB9DC8E2F43FB5E009AB8F7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 1BB9DC8A2F43FB5E009AB8F7 /* Build configuration list for PBXProject "Data-Project" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1BB9DC862F43FB5E009AB8F7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1BB9DC902F43FB5E009AB8F7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1BB9DC8E2F43FB5E009AB8F7 /* Data-Project */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1BB9DC8B2F43FB5E009AB8F7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1BB9DC942F43FB5E009AB8F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 74F2845676;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1BB9DC952F43FB5E009AB8F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 74F2845676;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1BB9DC972F43FB5E009AB8F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 74F2845676;
+				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = "/usr/local/opt/mysql-connector-c++";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/usr/local/Cellar/mysql-connector-c++/9.6.0/lib",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		1BB9DC982F43FB5E009AB8F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 74F2845676;
+				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = "/usr/local/opt/mysql-connector-c++";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/usr/local/Cellar/mysql-connector-c++/9.6.0/lib",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BB9DC8A2F43FB5E009AB8F7 /* Build configuration list for PBXProject "Data-Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BB9DC942F43FB5E009AB8F7 /* Debug */,
+				1BB9DC952F43FB5E009AB8F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1BB9DC962F43FB5E009AB8F7 /* Build configuration list for PBXNativeTarget "Data-Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BB9DC972F43FB5E009AB8F7 /* Debug */,
+				1BB9DC982F43FB5E009AB8F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BB9DC872F43FB5E009AB8F7 /* Project object */;
+}

@@ -1,6 +1,6 @@
 //
-//  DBHandler.cpp
-//  
+//  DBHandler.hpp
+//
 //
 //  Created by Hubert Tamayo on 3/21/26.
 //
