@@ -1,163 +1,131 @@
 #include <iostream>
-#include "linkedlist.hpp"
 #include "Dog.hpp"
 #include "Node.hpp"
+#include "LinkedList.hpp"
+#include "DBHandler.hpp"       // NEW
 using namespace std;
 
-/* Main will contain switch statement that asks
- * user to a key to inset dog object, delete dog object,
- * or update an object.
- *
- *template class for link list
- */
+int main()
+{
+    // ── DB Connection — change these to match your MySQL setup ───
+    DBHandler db("tcp://127.0.0.1:3306",  // host
+                 "root",                   // MySQL username
+                 "yourpassword",           // MySQL password
+                 "dog_adoption");          // database name
 
-int main() {
-    LinkedList<int>doglist;
-    
-    
-    /* Include switch statement that accepts
-     * characters from the user */
-    // Characters 'I' for insert, 'U' for update, and 'D' for delete, Q for quit
-    cout << "Please input the Characters 'I' for insert, "
-         << "'U' for update, 'S' for search, 'D' for delete,"
-         << " Q for quit:" << endl;
-    cin >> input;
-    char User_input1 = '\0';
-    char User_input2 = '\0';
-    int dogID, age;
-    string name;
-    string breed;
-    
-    // Characters 'E' for Employee, 'V' for Visitor, Q for quit
-    cout<< "Please input the Character 'E' if you are an"
-    << " Employee, 'V' if you are a visitor, or 'Q' "
-    << "to go back to main screen:";
+    char   User_input1 = '\0';
+    char   User_input2 = '\0';
+    int    dogID, age;
+    float  weight;                         // NEW
+    string name, breed;
+
+    LinkedList<Dog,int> List;
+
+    // ── Load existing dogs from DB into the list on startup ──────
+    if (db.isConnected())
+        db.loadAllIntoList(List);          // NEW
+
+    cout << "Please input the Character 'E' if you are an"
+         << " Employee, 'V' if you are a visitor, or 'Q' "
+         << "to go back to main screen: ";
     cin >> User_input1;
     cout << endl;
-    
-    while(User_input1 != 'Q')
+
+    while (User_input1 != 'Q')
     {
-        //Need to insert more code
-        switch(input)
+        switch (User_input1)
         {
-            case 'I':
-                cout << "Enter the new dog's id number: ";
-                cin >> dogID;
-                doglist.NodetoFront(dogID);
-                break;
-            case 'S':
-                cout<<"Enter the dog's id number that you would like to search for: ";
-                cin >> dogID;
-                if(doglist.searchNode(dogID)!=nullptr){
-                    cout<<"Dog with id " << dogID << " found." <<endl;
-                }
-                else
-                    cout<<"Dog with id " << dogID << " not found." <<endl;
-                break;
-            case 'U':
-                cout<<"Enter the dog's id number and their new id number: ";
-                cin >> dogID;
-                cin >> valueNew;
-                doglist.updateNode(dogID, valueNew);
-                break;
-            case 'D':
-                cout << "Enter which dog's id number you would like to delete: ";
-                cin >> dogID;
-                doglist.NodeDelete(dogID);
-                break;
-            default:
-                cout<<"You did not choose a valid input character"<<endl;
-        LinkedList<Dog,int> List;
-        switch(User_input1){
-                
-            case 'E':{
-                cout << "Please input the Characters 'I' for insert new dog, 'D' to "
-                << "delete dog information, and 'Q' to go back to the main"
-                << " screen:";
+            case 'E':
+            {
+                cout << "Please input 'I' to insert, 'D' to delete, 'Q' to go back: ";
                 cin >> User_input2;
                 cout << endl;
-                
-                while(User_input2 != 'Q')
+
+                while (User_input2 != 'Q')
                 {
-                    switch(User_input2)
+                    switch (User_input2)
                     {
                         case 'I':
                         {
-                            cout << "Please Create an An Animal Id:";
+                            cout << "Please Create an Animal ID: ";
                             cin >> dogID;
-                            cout << "Please input animal name:";
-                            cin >> name;
-                            cout << "Please input dog breed:";
-                            cin >> breed;
-                            cout << "Please input the Dog's Age:";
+                            cout << "Please input animal name: ";
+                            cin.ignore();
+                            getline(cin, name);
+                            cout << "Please input dog breed: ";
+                            getline(cin, breed);
+                            cout << "Please input the Dog's Age: ";
                             cin >> age;
-                            Dog dog(name, breed, age);
-                            List.NodetoFront(dog,dogID);
+                            cout << "Please input the Dog's Weight (lbs): ";  // NEW
+                            cin >> weight;
+
+                            Dog dog(name, breed, age, weight);
+                            List.NodetoFront(dog, dogID);    // your original logic
+                            db.insertDog(dogID, name, breed, age, weight);  // NEW: save to DB
                             break;
                         }
                         case 'D':
                         {
-                            cout << "Enter which dog's id number you would like to delete: ";
+                            cout << "Enter the dog ID to delete: ";
                             cin >> dogID;
-                            List.NodeDelete(dogID);
+                            List.NodeDelete(dogID);          // your original logic
+                            db.deleteDog(dogID);             // NEW: delete from DB
                             break;
-                            
                         }
                         default:
-                            cout<<"You did not choose a valid input character"<<endl;
-                            
+                            cout << "You did not choose a valid input character\n";
                     }
-                    if(User_input2 == 'Q')
-                    {
-                        cout << "Returning to main screen." <<endl;
+
+                    if (User_input2 == 'Q') {
+                        cout << "Returning to main screen.\n";
                         break;
                     }
-                    cout << "Please input the Characters 'I' for insert new dog, 'D' to "
-                    << "delete dog information, and 'Q' to go back to the main"
-                    << " screen:";
+                    cout << "Please input 'I' to insert, 'D' to delete, 'Q' to go back: ";
                     cin >> User_input2;
                     cout << endl;
                 }
-                
+                break;
             }
+
             case 'V':
             {
-                cout << "Please input the Characters 'S' to search for a dog,"
-                << " or 'Q' to go back to the main screen:";
+                cout << "Please input 'S' to search, 'Q' to go back: ";
                 cin >> User_input2;
-                while(User_input2 != 'Q')
+
+                while (User_input2 != 'Q')
                 {
-                    
-                    if(User_input2 =='S'){
-                        cout<<"Enter the dog's id number that you would like to search for: ";
+                    if (User_input2 == 'S')
+                    {
+                        cout << "Enter the dog ID to search for: ";
                         cin >> dogID;
-                        List.searchNode(dogID);
+                        Dog* dogptr = List.searchNode(dogID);  // your original logic
+                        if (dogptr == nullptr)
+                            cout << "The dog you are looking for does not exist.\n";
+                        else
+                            cout << "ID: "     << dogID               << "\n"
+                                 << "Name: "   << dogptr->getname()   << "\n"
+                                 << "Breed: "  << dogptr->getbreed()  << "\n"
+                                 << "Age: "    << dogptr->getAge()    << "\n"
+                                 << "Weight: " << dogptr->getWeight() << " lbs\n";  // NEW
                     }
                     else
-                        cout<<"You did not choose a valid input character"<<endl;
-                    
-                    cout << "Please input the Characters 'S' to search for a dog,"
-                    << " or 'Q' to go back to the main screen:";
+                        cout << "You did not choose a valid input character\n";
+
+                    cout << "Please input 'S' to search, 'Q' to go back: ";
                     cin >> User_input2;
                     cout << endl;
-                    
                 }
-                if(User_input1 == 'Q')
-                    cout << "You have Quit." <<endl;
+
+                if (User_input2 == 'Q')
+                    cout << "Returning to main screen.\n";
                 break;
-                
-                
             }
-                
         }
-        cout << "Please input the Characters 'I' for insert, "
-                 << "'U' for update, 'S' for search, 'D' for delete,"
-                 << " Q for quit:" << endl;
-        cin >> input;
+
+        cout << "Please input 'E' for Employee, 'V' for Visitor, 'Q' to quit: ";
+        cin >> User_input1;
+        cout << endl;
     }
-        cout << "You have Quit." <<endl;
-    
-        
-    }
+
     return 0;
 }

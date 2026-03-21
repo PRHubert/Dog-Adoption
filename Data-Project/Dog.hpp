@@ -8,34 +8,23 @@
 #ifndef Dog_hpp
 #define Dog_hpp
 #include <string>
-#include <iostream>
-#include <string>
 using namespace std;
-class Dog{
-public:
-    int dogID;
-    string dogName;
-    string dogBreed;
-    double dogCost;
-    int dogAge;
-    /* When the object is created this constructor
-     * will prompt the user into applying the information
-     * about the dog such as : Animal ID, Name, Breed, etc */
-};
+
 class Dog
 {
-    
 private:
-    
     int age;
-    std::string name;
-    std::string breed;
-    
+    string name;
+    string breed;
+    float weight;  // NEW
+
 public:
-    
-    
-    Dog(std::string name, std::string breed, int age);
-    
+    Dog(string name, string breed, int age, float weight = 0.0f);
+
+    int getAge();
+    float getWeight();  // NEW
+    string getname();
+    string getbreed();
 };
 
-#endif /* Dog_hpp */
+#endif
